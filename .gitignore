@@ -1,0 +1,5 @@
+venv/
+repo/
+__pycache__/
+*.zip
+ollama.log

@@ -1,0 +1,20 @@
+{
+  "calls": 61,
+  "wall_s": {
+    "median": 5.55,
+    "max": 32.42
+  },
+  "tokens_per_s": {
+    "median": 10.6,
+    "max": 12.8
+  },
+  "prompt_tokens": {
+    "median": 973.0,
+    "max": 1914.0
+  },
+  "output_tokens": {
+    "median": 31.0,
+    "max": 278.0
+  },
+  "first_load_s": 8.67
+}
